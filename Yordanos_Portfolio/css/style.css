@@ -1,0 +1,87 @@
+
+:root {
+  --accent: #0b6e6e;
+  --accent-ink: #ffffff;
+  --highlight: #f2b134;
+  --thumb-bg: #dfe8ee;
+  --bs-body-font-family: "Public Sans", "Segoe UI", system-ui, sans-serif;
+  --bs-body-bg: #f4f6f8;
+  --bs-tertiary-bg: #e8edf1;
+  --bs-body-color: #172033;
+  --bs-link-color: var(--accent);
+}
+[data-bs-theme="dark"] {
+  --accent: #4fc3c0;
+  --accent-ink: #0d1a24;
+  --thumb-bg: #24324a;
+  --bs-body-bg: #121a28;
+  --bs-tertiary-bg: #182234;
+  --bs-body-color: #eef2f7;
+  --bs-link-color: var(--accent);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+h1, h2, h3, .brand, .role { font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif; }
+h1 { letter-spacing: -.02em; }
+h2 { font-weight: 700; margin-bottom: 1.2rem; }
+:focus-visible { outline: 3px solid var(--highlight) !important; outline-offset: 2px; }
+
+.skip-link { position: absolute; left: -999px; top: 0; background: #172033; color: #fff; padding: .6rem 1rem; z-index: 2000; }
+.skip-link:focus { left: 0; }
+
+
+.brand { font-weight: 800; font-size: 1.25rem; }
+.navbar .nav-link { border-bottom: 2px solid transparent; }
+.navbar .nav-link.active, .navbar .nav-link:hover { border-color: var(--highlight); }
+
+
+.btn-accent { --bs-btn-bg: var(--accent); --bs-btn-border-color: var(--accent); --bs-btn-color: var(--accent-ink);
+  --bs-btn-hover-bg: var(--accent); --bs-btn-hover-border-color: var(--accent); --bs-btn-hover-color: var(--accent-ink);
+  --bs-btn-active-bg: var(--accent); --bs-btn-active-border-color: var(--accent); --bs-btn-active-color: var(--accent-ink); font-weight: 600; }
+.btn-outline-accent { --bs-btn-color: var(--accent); --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--accent); --bs-btn-hover-border-color: var(--accent); --bs-btn-hover-color: var(--accent-ink);
+  --bs-btn-active-bg: var(--accent); --bs-btn-active-border-color: var(--accent); --bs-btn-active-color: var(--accent-ink); font-weight: 600; }
+.btn-group .btn.active { background: var(--bs-body-color); color: var(--bs-body-bg); border-color: var(--bs-body-color); }
+
+
+.greeting { color: var(--accent); }
+.role { font-size: 1.3rem; font-weight: 500; }
+.portrait { margin: 0; position: relative; width: min(320px, 80%); }
+.portrait::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; background: var(--highlight); border-radius: 160px 160px 14px 14px; }
+.portrait img { position: relative; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; border-radius: 160px 160px 14px 14px; border: 3px solid var(--bs-body-color); }
+
+
+.facts > div > div, .facts .col { border-left: 4px solid var(--highlight); padding-left: 1rem; }
+.facts dt { font-size: .85rem; font-weight: 400; color: var(--bs-secondary-color); }
+.facts dd { margin: 0; font-weight: 600; }
+
+
+.progress { height: 10px; }
+.progress-bar { width: 0; background-color: var(--accent); transition: width 1s ease; }
+.accent-text { color: var(--accent); font-size: .85rem; }
+[data-bs-theme="dark"] .text-bg-light { background-color: #1e2a3f !important; color: #eef2f7 !important; }
+
+
+.card { border-radius: 10px; overflow: hidden; }
+.card-img-top { width: 100%; height: auto; }
+
+
+.timeline { list-style: none; margin: 0; padding: 0 0 0 1.6rem; border-left: 3px solid var(--accent); }
+.timeline li { position: relative; padding-bottom: 1.8rem; }
+.timeline li::before { content: ""; position: absolute; left: calc(-1.6rem - 9px); top: .35rem; width: 15px; height: 15px; border-radius: 50%; background: var(--highlight); border: 3px solid var(--bs-tertiary-bg); }
+.years { font-size: .9rem; font-weight: 600; color: var(--bs-secondary-color); }
+
+
+.plain { list-style: none; padding: 0; }
+.plain li { position: relative; padding: .3rem 0 .3rem 1.2rem; }
+.plain li::before { content: ""; position: absolute; left: 0; top: .9em; width: 7px; height: 7px; background: var(--accent); border-radius: 50%; }
+
+
+.form-status { font-weight: 600; color: var(--accent); }
+.form-control:focus { border-color: var(--accent); box-shadow: 0 0 0 .2rem rgba(11, 110, 110, .2); }
+
+@media (max-width: 767.98px) { .portrait { width: min(240px, 70%); margin-bottom: 1rem !important; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
