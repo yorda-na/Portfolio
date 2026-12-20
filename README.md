@@ -4,7 +4,7 @@ Individual assignment for **Internet Programming I (INSY3061)**, Department of I
 
 - **Student:** Yordanos Andualem
 - **ID:** 2076/17
-- **GitHub repository:** https://github.com/your-username/portfolio  <!-- replace with your link -->
+- **GitHub repository:** [(https://yorda-na.github.io/Portfolio/)]
 
 ## About the project
 
